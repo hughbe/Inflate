@@ -1,0 +1,296 @@
+[
+ {
+  "file": "empty-level0.zz",
+  "input": "empty",
+  "format": "zlib",
+  "dictionary": false
+ },
+ {
+  "file": "empty-level1.zz",
+  "input": "empty",
+  "format": "zlib",
+  "dictionary": false
+ },
+ {
+  "file": "empty-level6.zz",
+  "input": "empty",
+  "format": "zlib",
+  "dictionary": false
+ },
+ {
+  "file": "empty-level9.zz",
+  "input": "empty",
+  "format": "zlib",
+  "dictionary": false
+ },
+ {
+  "file": "empty.deflate",
+  "input": "empty",
+  "format": "deflate",
+  "dictionary": false
+ },
+ {
+  "file": "empty.gz",
+  "input": "empty",
+  "format": "gzip",
+  "dictionary": false
+ },
+ {
+  "file": "byte-level0.zz",
+  "input": "byte",
+  "format": "zlib",
+  "dictionary": false
+ },
+ {
+  "file": "byte-level1.zz",
+  "input": "byte",
+  "format": "zlib",
+  "dictionary": false
+ },
+ {
+  "file": "byte-level6.zz",
+  "input": "byte",
+  "format": "zlib",
+  "dictionary": false
+ },
+ {
+  "file": "byte-level9.zz",
+  "input": "byte",
+  "format": "zlib",
+  "dictionary": false
+ },
+ {
+  "file": "byte.deflate",
+  "input": "byte",
+  "format": "deflate",
+  "dictionary": false
+ },
+ {
+  "file": "byte.gz",
+  "input": "byte",
+  "format": "gzip",
+  "dictionary": false
+ },
+ {
+  "file": "text-level0.zz",
+  "input": "text",
+  "format": "zlib",
+  "dictionary": false
+ },
+ {
+  "file": "text-level1.zz",
+  "input": "text",
+  "format": "zlib",
+  "dictionary": false
+ },
+ {
+  "file": "text-level6.zz",
+  "input": "text",
+  "format": "zlib",
+  "dictionary": false
+ },
+ {
+  "file": "text-level9.zz",
+  "input": "text",
+  "format": "zlib",
+  "dictionary": false
+ },
+ {
+  "file": "text-huffman.zz",
+  "input": "text",
+  "format": "zlib",
+  "dictionary": false
+ },
+ {
+  "file": "text-rle.zz",
+  "input": "text",
+  "format": "zlib",
+  "dictionary": false
+ },
+ {
+  "file": "text-fixed.zz",
+  "input": "text",
+  "format": "zlib",
+  "dictionary": false
+ },
+ {
+  "file": "text-window9.zz",
+  "input": "text",
+  "format": "zlib",
+  "dictionary": false
+ },
+ {
+  "file": "text-memlevel1.zz",
+  "input": "text",
+  "format": "zlib",
+  "dictionary": false
+ },
+ {
+  "file": "text.deflate",
+  "input": "text",
+  "format": "deflate",
+  "dictionary": false
+ },
+ {
+  "file": "text.gz",
+  "input": "text",
+  "format": "gzip",
+  "dictionary": false
+ },
+ {
+  "file": "random-level0.zz",
+  "input": "random",
+  "format": "zlib",
+  "dictionary": false
+ },
+ {
+  "file": "random-level1.zz",
+  "input": "random",
+  "format": "zlib",
+  "dictionary": false
+ },
+ {
+  "file": "random-level6.zz",
+  "input": "random",
+  "format": "zlib",
+  "dictionary": false
+ },
+ {
+  "file": "random-level9.zz",
+  "input": "random",
+  "format": "zlib",
+  "dictionary": false
+ },
+ {
+  "file": "random-huffman.zz",
+  "input": "random",
+  "format": "zlib",
+  "dictionary": false
+ },
+ {
+  "file": "random-rle.zz",
+  "input": "random",
+  "format": "zlib",
+  "dictionary": false
+ },
+ {
+  "file": "random-fixed.zz",
+  "input": "random",
+  "format": "zlib",
+  "dictionary": false
+ },
+ {
+  "file": "random-window9.zz",
+  "input": "random",
+  "format": "zlib",
+  "dictionary": false
+ },
+ {
+  "file": "random-memlevel1.zz",
+  "input": "random",
+  "format": "zlib",
+  "dictionary": false
+ },
+ {
+  "file": "random.deflate",
+  "input": "random",
+  "format": "deflate",
+  "dictionary": false
+ },
+ {
+  "file": "random.gz",
+  "input": "random",
+  "format": "gzip",
+  "dictionary": false
+ },
+ {
+  "file": "repeats-level0.zz",
+  "input": "repeats",
+  "format": "zlib",
+  "dictionary": false
+ },
+ {
+  "file": "repeats-level1.zz",
+  "input": "repeats",
+  "format": "zlib",
+  "dictionary": false
+ },
+ {
+  "file": "repeats-level6.zz",
+  "input": "repeats",
+  "format": "zlib",
+  "dictionary": false
+ },
+ {
+  "file": "repeats-level9.zz",
+  "input": "repeats",
+  "format": "zlib",
+  "dictionary": false
+ },
+ {
+  "file": "repeats-huffman.zz",
+  "input": "repeats",
+  "format": "zlib",
+  "dictionary": false
+ },
+ {
+  "file": "repeats-rle.zz",
+  "input": "repeats",
+  "format": "zlib",
+  "dictionary": false
+ },
+ {
+  "file": "repeats-fixed.zz",
+  "input": "repeats",
+  "format": "zlib",
+  "dictionary": false
+ },
+ {
+  "file": "repeats-window9.zz",
+  "input": "repeats",
+  "format": "zlib",
+  "dictionary": false
+ },
+ {
+  "file": "repeats-memlevel1.zz",
+  "input": "repeats",
+  "format": "zlib",
+  "dictionary": false
+ },
+ {
+  "file": "repeats.deflate",
+  "input": "repeats",
+  "format": "deflate",
+  "dictionary": false
+ },
+ {
+  "file": "repeats.gz",
+  "input": "repeats",
+  "format": "gzip",
+  "dictionary": false
+ },
+ {
+  "file": "text-dictionary.zz",
+  "input": "text",
+  "format": "zlib",
+  "dictionary": true
+ },
+ {
+  "file": "text-dictionary.deflate",
+  "input": "text",
+  "format": "deflate",
+  "dictionary": true
+ },
+ {
+  "file": "text-5000-header.gz",
+  "input": "text-5000",
+  "format": "gzip",
+  "dictionary": false
+ },
+ {
+  "file": "text-5000-twice.gz",
+  "input": "text-5000-twice",
+  "format": "gzip",
+  "dictionary": false
+ }
+]
